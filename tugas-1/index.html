@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Web Development Bootcamp</title>
+
+    <!-- Hubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <h1>Beginner Web Development Bootcamp</h1>
+        <p class="tagline">
+            Start your journey in web development by learning HTML, CSS, and JavaScript.
+        </p>
+    </header>
+
+    <!-- Konten utama -->
+    <main class="container">
+
+        <!-- About Event -->
+        <section class="card">
+            <h2>About the Event</h2>
+            <p>
+                This bootcamp is designed for beginners who want to start learning
+                web development. Participants will learn the basics of HTML,
+                CSS, and JavaScript while building a simple interactive website.
+            </p>
+        </section>
+
+        <!-- Topics -->
+        <section class="card">
+            <h2>Topics Covered</h2>
+            <ul>
+                <li>HTML structure and semantic elements</li>
+                <li>CSS styling and layout</li>
+                <li>JavaScript basics and DOM manipulation</li>
+                <li>Building a simple interactive webpage</li>
+            </ul>
+        </section>
+
+        <!-- Event Details -->
+        <section class="card">
+            <h2>Event Details</h2>
+            <ul>
+                <li>Date: 15 April 2026</li>
+                <li>Time: 09.00 - 12.00</li>
+                <li>Location: Online via Zoom</li>
+                <li>Speaker: Web Development Mentor</li>
+            </ul>
+        </section>
+
+        <!-- Registration -->
+        <section class="card">
+            <h2>Event Registration</h2>
+
+            <form id="registration-form" class="form">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input id="name" type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Background</label>
+                    <select id="level" name="level">
+                        <option value="No programming experience">No programming experience</option>
+                        <option value="Basic HTML/CSS">Basic HTML/CSS</option>
+                        <option value="Have built a website before">Have built a website before</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group-inline">
+                    <label>
+                        <input id="join-wa" type="checkbox">
+                        Join WhatsApp Community
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Register
+                </button>
+
+                <p id="error-message" class="message error"></p>
+                <p id="success-message" class="message success"></p>
+
+            </form>
+        </section>
+
+        <!-- Participants -->
+        <section class="card">
+            <h2>Registered Participants</h2>
+
+            <ul id="participants-list" class="participants-list">
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Built for Beginner Web Development Bootcamp 2026</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
